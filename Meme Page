@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meme Page</title>
+</head>
+<body>
+
+<h1>😂 Programming Meme Page 😂</h1>
+
+<h2>Expectation</h2>
+<img src="https://i.imgflip.com/30b1gx.jpg" width="350">
+<p>I will complete all assignments today.</p>
+
+<h2>Reality</h2>
+<img src="https://i.imgflip.com/1bij.jpg" width="350">
+<p>Watching YouTube tutorials for 5 hours.</p>
+
+<h2>Final Result</h2>
+<img src="https://i.imgflip.com/26am.jpg" width="350">
+<p>Deadline is tomorrow 😭</p>
+
+</body>
+</html>
